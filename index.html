@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+  <title>Expense Tracker</title>
+</head>
+
+<body>
+  <header>
+    <nav class="top-navbar">
+      <div id="wallet">
+       <i class="fa-solid fa-wallet"></i>
+       <div id="line"></div>
+       <h1>Expense <span>Tracker</span></h1>
+      </div>
+      <i class="fa-solid fa-moon"></i>
+    </nav>
+  </header>
+  <main>
+    <div class="dashboard">
+      <div class="model">
+       <form class="input-form" hidden>
+         <input type="text" id="title" name="title" placeholder="Title" required>
+         <input type="number" id="amount" name="amount" placeholder="Amount" required min="1" max="9990000000" step="0.01">
+        
+        <div class="field"> 
+         <div class="type-field">
+          <label for="type">Type
+           <select required id="type" name="type">
+            <option value="">Select Type</option>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+           </select>
+          </label>
+         </div>
+          <div class="date-field">
+           <label for="date">Date</label>
+           <input type="date" name="date" id="date" required>
+          </div>
+        </div>
+        <button id="sub-btn" type="submit">+</button>
+        <button id="close-button" type="button">×</button>
+        
+       </form>
+      </div>
+      
+      <section class="balance-section">
+       <i class="fa-solid fa-dollar-sign"></i>
+       <p>Total Balance</p>
+       <h1 class="total">₹0</h1>
+      </section>
+      
+      <section class="dash-sum">
+        <section class="summary-section">
+         <div class="icon-circle up">
+          <i class="fa-solid fa-circle-arrow-up"></i>
+         </div>
+          
+         <div>
+          <p>Total Income</p>
+          <h1 id="total-income">₹0</h1>
+         </div>
+        
+        </section>
+      
+        <section class="transaction-section">
+         <div class="icon-circle down">
+          <i class="fa-solid fa-circle-arrow-down"></i>
+         </div>
+         <div>
+          <p>Total Expenses</p>
+          <h1 id="total-expenses">₹0</h1>
+         </div>
+        </section>
+        
+      </section>
+      
+      <section class="transaction">
+        <h1 id="recent">Recent Transactions</h1>
+        <div class="transaction-list">
+          <div class="empty-msg">
+           <i class="fa-solid fa-clipboard-list"></i>
+           <h4 >no transactions yet!</h4>
+           <p>add your first transaction to get started</p>
+          </div>
+        </div>
+        
+      </section>
+      
+      <button id="transaction-btn" type="button">+ Add Transaction</button>
+    </div>
+  </main>
+  <footer>
+    <nav class="bottom-nav">
+      <section class="home" id="home">
+        <i class="fa-solid fa-house"></i>
+        <p>Home</p>
+      </section>
+      
+      <section class="analytics" id="analytics">
+        <i class="fa-solid fa-square-poll-vertical"></i>
+        <p>Analytics</p>
+      </section>
+      
+      <section class="settings" id="settings">
+        <i class="fa-solid fa-gear"></i>
+        <p>Settings</p>
+      </section>
+    </nav>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
